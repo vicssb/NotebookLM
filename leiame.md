@@ -58,7 +58,7 @@ A base de conhecimento foi construída a partir de artigos de domínio público,
 * [Tabela de dados](artefatos\FenômenoDaCavitação.xlsx)
 
 
-## . Miniguia de Estudo 
+## 5. Miniguia de Estudo 
 
 ### 📖 Resumos Estruturados do Assunto
 
