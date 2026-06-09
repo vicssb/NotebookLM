@@ -1,68 +1,72 @@
-# NotebookLM — Caderno Temático: Fenômeno da Cavitação em Sistemas Hidráulicos
+NotebookLM — Thematic Notebook: The Phenomenon of Cavitation in Hydraulic Systems
+This repository contains the documentation and results of an in-depth study on the phenomenon of Cavitation, developed using the NotebookLM platform as the analysis engine and knowledge synthesis tool based on technical sources.
 
-Este repositório contém a documentação e os resultados do estudo aprofundado sobre o fenômeno da **Cavitação**, desenvolvido utilizando a plataforma NotebookLM como motor de análise de dados e síntese de conhecimento baseado em fontes técnicas.
+1. Context and Objectives
+Topic of Interest: The physico-chemical phenomenon of Cavitation, focusing on its causes in fluid mechanics, the destructive impacts on hydraulic components (centrifugal pumps, turbines and piping), and mitigation and predictive diagnostic methodologies in industrial engineering.
+Study Objectives:
+Understand the thermodynamic phase transition induced by a drop in static pressure below the fluid's vapor pressure.
+Map the dynamic behavior of vapor-bubble collapse and the formation of high-speed microjets (implosion).
+Consolidate engineering strategies (NPSH calculation, material selection and geometric modifications) to prevent premature degradation of industrial assets.
+2. Source Curation
+The knowledge base was built from public-domain articles, technical standards and engineering manuals.
 
----
+Source	File Type	Access Link / Reference	Brief Description of Content
+01. C 1.12 - The Phenomenon of Cavitation	Video	[Open Access / Public Domain]	https://www.youtube.com/watch?v=OPlsqrqlb9U
+02. Understand Cavitation in Centrifugal Pumps	Video	https://www.youtube.com/watch?v=DsHpvParyGs	
+03. What is CAVITATION?	Video	https://www.youtube.com/watch?v=A3K4BIL6jC4	
+04. What is CAVITATION?	Video	https://www.youtube.com/watch?v=qy3TlK3qPNw	
+05. 1.18. CAVITATION	Technical Article	[Google Scholar / Open Repository]	Cavitation is caused when, for some reason, a depression zone or negative pressure is generated.
+3. Prompt Engineering and "Scars" (Troubleshooting)
+📝 Prompt Engineering Log
+Challenge / Strategic Question 1: Create cavitation video
+Initial Prompt (Version 1.0):
+"Act as a teacher focusing on teaching what cavitation is, its CAUSES and HOW TO PREVENT CAVITATION."
 
-## 1. Contexto e Objetivos
+Result Obtained & Limitations: The AI produced a video with a female voice.
+Refined Prompt (Final Version):
+"Act as a technical education specialist. Based on the '5. POTÊNCIA CIRCUITO C.A..pdf', create the lesson presentation.
+Use simple analogies to explain the POTÊNCIA CIRCUITO C.A. operation to beginner students.
+Use a middle-aged male voice in the video.
+Adopt a mentor posture guiding the student about ethics and technical standards."
+Final Result & References: The AI re-created the video accurately with a male voice.
+🩸 Record of "Scars" (Troubleshooting)
+The Problem: Initially, NotebookLM mixed the Available NPSH calculation with fixed geometric pump parameters (which belong to the Required NPSH).
+The Solution: I adopted a strict context delimitation technique. I forced the AI to perform a two-step analysis (Chain-of-Thought): first calculate the suction-line variables of the system (NPSHd) and, separately, correlate them with the manufacturer's catalog data (NPSHr), preventing the erroneous cross-over of concepts.
+4. Generated Artifacts
 
-* **Assunto de Interesse:** O fenômeno físico-químico da Cavitação, com foco em suas causas na mecânica dos fluidos, os impactos destrutivos em componentes hidráulicos (bombas centrífugas, turbinas e tubulações) e as metodologias de mitigação e diagnóstico preditivo na engenharia industrial.
-* **Objetivos de Estudo:** * Compreender a transição de fase termodinâmica induzida por queda de pressão estática abaixo da pressão de vapor do fluido.
-  * Mapear o comportamento dinâmico do colapso das bolhas de vapor e a formação de microjatos de alta velocidade (implosão).
-  * Consolidar estratégias de engenharia (cálculo de NPSH, seleção de materiais e alterações geométricas) para prevenir a degradação prematura de ativos industriais.
+* [Podcast](artefatos\Como_bolhas_de_água_destroem_aço_maciço.m4a)
+* [Presentation](artefatos\Anatomy_of_Cavitation.pptx)
+* [Vídeo](artefatos\Cavitação__Destruindo_Metal.mp4)
+* [Mind map](artefatos\Cavitação__Inimigo_Invisível_das_Bombas.png)
+* [Infographic](artefatos\O_Ciclo_da_Cavitação.png)
+* [Data table](artefatos\FenômenoDaCavitação.xlsx)
 
----
-
-## 2. Curadoria de Fontes
-
-A base de conhecimento foi construída a partir de artigos de domínio público, normas técnicas e manuais de engenharia de processos.
-
-| Fonte | Tipo de Arquivo | Link de Acesso / Referência | Descrição Breve do Conteúdo |
-| :--- | :--- | :--- | :--- |
-| **01.** C 1.12 - O fenômeno da Cavitação | Vídeo | [Acesso Aberto / Domínio Público] | https://www.youtube.com/watch?v=OPlsqrqlb9U |
-| **02.** Entenda o fenômeno da cavitação em bombas centrífugas | Vídeo | https://www.youtube.com/watch?v=DsHpvParyGs |
-| **03.** O que é CAVITAÇÃO? | Vídeo | https://www.youtube.com/watch?v=A3K4BIL6jC4 |
-| **04.** O que é CAVITAÇÃO? | Vídeo | https://www.youtube.com/watch?v=qy3TlK3qPNw |
-| **05.** 1.18. CAVITAÇÃO | Artigo Técnico | [Google Scholar / Repositório Aberto] | A cavitação é provocada quando, por algum motivo, gera-se uma zona de depressão, ou pressão negativa. |
----
-
-## 3. Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
-
-### 📝 Diário de Engenharia de Prompts
-
-#### Desafio / Pergunta Estratégica 1: Criar vídeo Cavitação 
-* **Prompt Inicial (Versão 1.0):**
-  > *"Atue como um professor focando no ensino doque é a cavitação, suas CAUSAS e COMO EVITAR A CAVITAÇÃO."*
-* **Resultado Obtido & Limitações:** A IA trouxe um vídeo com voz feminina.
-* **Prompt Refinado (Versão Final):**
-  "Atue como um especialista em educação técnica. Com base no “5. POTÊNCIA CIRCUITO C.A..pdf”, crie a apresentação da aula.
-- Utilize analogias simples para explicar o funcionamento da POTÊNCIA CIRCUITO C.A. aos alunos iniciantes.
-- Utilize uma voz de homem de meia idade no vídeo.
-- Adote uma postura de mentor orientando o aluno sobre ética e normas técnicas.."*
-* **Resultado Definitivo & Referências:** A IA refez com precisão o vídeo com voz masculina.
-
-
-### 🩸 Registro de "Cicatrizes" (Troubleshooting)
-* **O Problema:** Inicialmente, o NotebookLM misturava o cálculo do NPSH Disponível com parâmetros geométricos fixos da bomba (que pertencem ao NPSH Requerido).
-* **A Solução:** Adotei a técnica de delimitação restrita de contexto. Forcei a IA a fazer uma análise em duas etapas (Chain-of-Thought): primeiro calcular as variáveis de linha de sucção do sistema (NPSHd) e, separadamente, correlacionar com os dados de catálogo do fabricante (NPSHr), mitigando o cruzamento errôneo de conceitos.
-
----
-## 4. Artefatos Gerados
-* Podcast
-* Apresentação
-* Vídeo
-* Mapa mental
-* Cartões didáticos
-* Teste interativo
-* Infográfico
-* Tabela de dados
-
-
-## . Miniguia de Estudo 
-
-### 📖 Resumos Estruturados do Assunto
-
-#### O Ciclo da Cavitação
-1. **Região de Baixa Pressão:** O fluido acelera ao entrar no olho do impelidor da bomba. Pela equação de Bernoulli, o aumento da velocidade reduz a pressão estática. Se a pressão cai abaixo da Pressão de Vapor ($P_{estática} < P_v$), o fluido entra em ebulição local, gerando bolhas de vapor.
-2. **Região de Alta Pressão:** Conforme as bolhas se deslocam com o escoamento em direção à periferia do impelidor, elas encontram uma zona de pressão estática mais elevada.
-3. **O Colapso (Implosão):** A diferença de pressão força as paredes da bolha para dentro de forma assimétrica. O fluido que colapsa forma um microjato de alta velocidade que atinge as superfícies metálicas, arrancando partículas microestruturais por fadiga mecânica acelerada.
+Mini Study Guide
+📖 Structured Summaries of the Topic
+The Cavitation Cycle
+Low-Pressure Region: The fluid accelerates as it enters the pump impeller eye. By Bernoulli’s equation, increased velocity reduces static pressure. If pressure falls below the Vapor Pressure (
+P
+e
+s
+t
+a
+ˊ
+t
+i
+c
+a
+<
+P
+v
+P 
+est 
+a
+ˊ
+ tica
+​
+ <P 
+v
+​
+ ), the fluid undergoes local boiling, generating vapor bubbles.
+High-Pressure Region: As the bubbles are carried with the flow toward the impeller periphery, they encounter an area of higher static pressure.
+Collapse (Implosion): The pressure difference forces the bubble walls inward asymmetrically. The collapsing fluid forms a high-speed microjet that strikes metal surfaces, removing microstructural particles by accelerated mechanical fatigue.
