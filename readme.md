@@ -19,11 +19,11 @@ A base de conhecimento foi construída a partir de artigos de domínio público,
 
 | Fonte | Tipo de Arquivo | Link de Acesso / Referência | Descrição Breve do Conteúdo |
 | :--- | :--- | :--- | :--- |
-| **01.** C 1.12 - O fenômeno da Cavitação | Vídeo | [Acesso Aberto / Domínio Público] | Fundamentos matemáticos da equação de Bernoulli, escoamento de fluidos e perfis de pressão estática/dinâmica. |
-| **02.** Entenda o fenômeno da cavitação em bombas centrífugas | Vídeo | [Manual Técnico Fabricante] | Conceitos práticos de NPSH Requerido (NPSHr), NPSH Disponível (NPSHd) e curvas de eficiência operacional. |
-| **03.** O que é CAVITAÇÃO? | Vídeo | [Google Scholar / Repositório Aberto] | Análise metalúrgica do desgaste por impacto de microjatos e fadiga superficial induzida por implosões de bolhas. |
-| **04.** O que é CAVITAÇÃO? | Vídeo | [Google Scholar / Repositório Aberto] | Análise metalúrgica do desgaste por impacto de microjatos e fadiga superficial induzida por implosões de bolhas. |
-| **05.** O que é CAVITAÇÃO? | Artigo Técnico | [Google Scholar / Repositório Aberto] | Análise metalúrgica do desgaste por impacto de microjatos e fadiga superficial induzida por implosões de bolhas. |
+| **01.** C 1.12 - O fenômeno da Cavitação | Vídeo | [Acesso Aberto / Domínio Público] | https://www.youtube.com/watch?v=OPlsqrqlb9U |
+| **02.** Entenda o fenômeno da cavitação em bombas centrífugas | Vídeo | https://www.youtube.com/watch?v=DsHpvParyGs |
+| **03.** O que é CAVITAÇÃO? | Vídeo | https://www.youtube.com/watch?v=A3K4BIL6jC4 |
+| **04.** O que é CAVITAÇÃO? | Vídeo | https://www.youtube.com/watch?v=qy3TlK3qPNw |
+| **05.** 1.18. CAVITAÇÃO | Artigo Técnico | [Google Scholar / Repositório Aberto] | A cavitação é provocada quando, por algum motivo, gera-se uma zona de depressão, ou pressão negativa. |
 ---
 
 ## 3. Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
@@ -35,11 +35,11 @@ A base de conhecimento foi construída a partir de artigos de domínio público,
   > *"Atue como um professor focando no ensino doque é a cavitação, suas CAUSAS e COMO EVITAR A CAVITAÇÃO."*
 * **Resultado Obtido & Limitações:** A IA trouxe um vídeo com voz feminina.
 * **Prompt Refinado (Versão Final):**
-  > *"Atue como um especialista em educação técnica. Com base no “5. POTÊNCIA CIRCUITO C.A..pdf”, crie a apresentação da aula.
+  "Atue como um especialista em educação técnica. Com base no “5. POTÊNCIA CIRCUITO C.A..pdf”, crie a apresentação da aula.
 - Utilize analogias simples para explicar o funcionamento da POTÊNCIA CIRCUITO C.A. aos alunos iniciantes.
 - Utilize uma voz de homem de meia idade no vídeo.
 - Adote uma postura de mentor orientando o aluno sobre ética e normas técnicas.."*
-* **Resultado Definitivo & Referências:** A IA diferenciou com precisão o colapso macroscópico do ar comprimido (amortecido) da implosão violenta do vapor de água (cavitação), ancorada nos capítulos de perda de carga do Manual Técnico.
+* **Resultado Definitivo & Referências:** A IA refez com precisão o vídeo com voz masculina.
 
 
 ### 🩸 Registro de "Cicatrizes" (Troubleshooting)
